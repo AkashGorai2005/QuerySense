@@ -44,3 +44,54 @@ _Last reviewed: 2026-11-27_
 ## Decision log
 - 2026-11-27: Database developer unavailable. Build Flask backend against temporary in-memory repository first; integrate Supabase later through repository interface.
 - 2026-11-27: Six-route OpenAPI contract retained from project starter pack. Any schema/category changes require team decision.
+## Milestone: Backend API Testing Completed
+
+### Verified
+- Flask server and health endpoint working
+- 11 automated tests passed
+- Customer and admin login tested
+- Ticket creation, retrieval, and listing tested
+- Admin ticket updates working
+- Customer/admin permissions verified (403)
+- Invalid authentication rejected (401)
+- Invalid ticket input rejected (400)
+- Nonexistent ticket rejected (404)
+
+### Pending
+- Real NLP model integration
+- Supabase integration
+- Final integration and regression tests
+
+### Next Task
+- Save working backend using Git
+- Prepare NLP integration interface and tests
+
+## Milestone — Supabase Backend Integration
+Date: 2026-12-01
+
+### Completed and Verified
+- Connected Flask to Supabase PostgreSQL.
+- Implemented selectable memory and Supabase storage.
+- Verified customer and admin authentication.
+- Verified customer ticket creation and retrieval.
+- Confirmed tickets persist in Supabase.
+- Verified admin ticket status updates.
+- Verified ticket audit history.
+- Verified unauthenticated requests are rejected (401).
+- Verified customer access to admin actions is rejected (403).
+- Verified customer-to-customer ticket isolation.
+- Added first automated Supabase integration test.
+- Full test suite passed: 12 tests.
+
+### Current Limitations
+- NLP classifier is still in mock mode.
+- Supabase integration test depends on existing Ticket #3.
+- Database tests are not yet isolated or independently repeatable.
+- Deployment and production security have not been verified.
+
+### Next Tasks
+1. Make Supabase integration tests independent of existing data.
+2. Expand automated authentication and authorization tests.
+3. Verify frontend API readiness and documentation.
+4. Integrate the trained NLP model when available.
+5. Prepare deployment configuration and final validation.

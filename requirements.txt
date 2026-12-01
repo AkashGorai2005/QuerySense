@@ -5,3 +5,5 @@ pytest>=8,<10
 # Install scikit-learn and joblib only when real classifier file is ready:
 # scikit-learn
 # joblib
+SQLAlchemy>=2.0,<3
+psycopg[binary]>=3.0,<4
